@@ -140,7 +140,7 @@ export async function initExperienceSection() {
       } else if (currentProgress < 0.65) {
         hudPhase.textContent = "SELF-DIRECTED LEARNING";
       } else {
-        hudPhase.textContent = "FREELANCE / INDEPENDENT";
+        hudPhase.textContent = "COMMUNITY & CONTRIBUTION";
       }
     }
 
