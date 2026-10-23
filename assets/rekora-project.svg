@@ -1,0 +1,20 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" fill="#F2F2EC"/>
+  <rect x="92" y="88" width="1416" height="824" rx="30" fill="#171A18"/>
+  <rect x="142" y="138" width="1316" height="110" rx="16" fill="#242825"/>
+  <circle cx="190" cy="193" r="13" fill="#B6C7A4"/>
+  <circle cx="230" cy="193" r="13" fill="#73866A"/>
+  <text x="280" y="202" fill="#E8ECE1" font-family="Arial, sans-serif" font-size="26" letter-spacing="7">REKORA / TAX RECONCILIATION</text>
+  <text x="160" y="362" fill="#F4F5F0" font-family="Georgia, serif" font-size="118">Intelligent</text>
+  <text x="160" y="486" fill="#B6C7A4" font-family="Georgia, serif" font-size="118">reconciliation.</text>
+  <text x="166" y="552" fill="#C5CBC1" font-family="Arial, sans-serif" font-size="24" letter-spacing="4">GST • GSTR-2B • BANK STATEMENTS</text>
+  <rect x="162" y="632" width="575" height="192" rx="18" fill="#252A26" stroke="#586753"/>
+  <text x="202" y="690" fill="#B6C7A4" font-family="Arial, sans-serif" font-size="18" letter-spacing="4">MATCHED TRANSACTIONS</text>
+  <text x="202" y="774" fill="#F4F5F0" font-family="Georgia, serif" font-size="74">38,500+</text>
+  <rect x="774" y="632" width="576" height="192" rx="18" fill="#252A26" stroke="#586753"/>
+  <text x="814" y="690" fill="#B6C7A4" font-family="Arial, sans-serif" font-size="18" letter-spacing="4">DISCREPANCY TYPES</text>
+  <text x="814" y="774" fill="#F4F5F0" font-family="Georgia, serif" font-size="74">13</text>
+  <path d="M1374 386C1374 485.411 1293.41 566 1194 566C1094.59 566 1014 485.411 1014 386C1014 286.589 1094.59 206 1194 206C1293.41 206 1374 286.589 1374 386Z" stroke="#B6C7A4" stroke-width="3"/>
+  <path d="M1100 418L1168 350L1220 402L1300 320" stroke="#F4F5F0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1100" cy="418" r="12" fill="#B6C7A4"/><circle cx="1168" cy="350" r="12" fill="#B6C7A4"/><circle cx="1220" cy="402" r="12" fill="#B6C7A4"/><circle cx="1300" cy="320" r="12" fill="#B6C7A4"/>
+</svg>
